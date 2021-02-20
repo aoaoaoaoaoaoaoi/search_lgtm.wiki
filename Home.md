@@ -11,6 +11,7 @@ elm 0.19.1 + [elm-live](https://github.com/wking-io/elm-live) 4.0.2
 
 ## デコーダーのネスト処理
 [Elmの基本的なJSONのデコードをかなり親切に解説する](https://qiita.com/canisterism/items/3faafe384fb0d5c95708)
+[Decoding a list of records](https://riptutorial.com/elm/example/22243/decoding-a-list-of-records)
 
 ## Httpヘッダー書き方
 [ElmでJSON APIを叩く最低限](https://qiita.com/dyoshikawa/items/a9ee32b84211f381f2c2)
